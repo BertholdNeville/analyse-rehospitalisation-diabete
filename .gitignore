@@ -1,0 +1,11 @@
+# Données produites par les notebooks : on les régénère, on ne les partage pas
+data/processed/*
+!data/processed/.gitkeep
+
+# Fichiers temporaires de Python et de Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Fichiers créés par Windows
+Thumbs.db
+desktop.ini
